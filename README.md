@@ -1,4 +1,4 @@
-# xyzbank
+# Automation Testing XYZ Bank using Cypress and Bun
 
 To install dependencies:
 
@@ -6,4 +6,9 @@ To install dependencies:
 bun install
 ```
 
-This project was created using `bun init` in bun v1.2.22. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+To run the tests
+
+```bash
+bun cv:run  #for cli
+bun cv:open #for gui
+```
